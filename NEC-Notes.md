@@ -1,0 +1,5 @@
+(1) The Boston South Station improvements allow for six extra slots BOS->NHV.  There is no corresponding project in MNRR territory.  This appears to create a weird bottleneck (you can never run all of those trains through, it seems) unless the LSL and Inland Route trains are also being counted here (which might well be the case).
+
+(2) There should probably be some runtime bonuses for improving the NEC's SOGR.  I'm looking over the 2010 NEC Master Plan, and I'd note that it targeted 3:08 NYP->BOS and 2:21/2:15 NYP->WAS for the Acelas (coming from 3:31 and 2:45, respectively, at the time).  Current travel times are between 3:41-3:58 NYP->BOS and 2:54 and 3:08 NYP->WAS, which is *ahem* not the direction that they should have moved in, and a lot of that is SOGR backlog.  I will concede that this might be happening in the background in the game, but if so the SOGR report should probably indicate this.  Taking a rough midpoint of current timetables, my guess is that SOGR elements are probably worth 30 minutes or so overall on each segment.
+
+Source: https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/15016/2010-05%20NEC%20Infrastructure%20Master%20Plan.pdf
