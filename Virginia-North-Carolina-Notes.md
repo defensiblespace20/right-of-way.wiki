@@ -49,3 +49,8 @@ Of note, the report estimated Norfolk at $412.3m for 3x/day at 79 MPH vs $475m/$
 
 Added midday 12/17:
 Newport News should have a third slot enabled by Long Bridge.  NPN had a train shuffle due to the project, but my understanding is that Norfolk and Newport News both go to 3x/day in 2030.
+
+Since it looks like we're going for the whole BAMA [1] plan, I'm wondering if it might not be worth a timetable management program for the NEC/SEC trains - running trains across all the segments would theoretically max ridership, but if I use a Regional timetable as an example, I think SEHSR NYP-CLT is just over 10 hours (the EIS gives 10:16), Boston-New York is a bit over 4 hours (4:10), add 10 minutes at NYP (so, 14:36 total), and then the diesel alternative for CLT-ATL adds 2:44 (so 18:20).  At some point you're running out of daylight and/or running a bunch of "clumped" trains.  This is a longer-term discussion, however.
+
+
+[1] Boston-Atlanta Metropolitan Axis, from the Sprawl trilogy
