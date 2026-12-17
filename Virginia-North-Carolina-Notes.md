@@ -7,22 +7,34 @@ Added 12/17:
 https://railroads.dot.gov/sites/fra.dot.gov/files/fra_net/2322/Tier_1_FEIS.pdf
 
 Page 53 of the PDF (listed as page 2-3) gives the following costs and page 286 (page 11 of a PDF presentation) gives the times:
+
 -90 MPH on the Peninsula/Newport News line (CSX): $330m estimate (reduce to $230m?)
+
 ->Reduces runtime by 8 minutes from "No Action" and 22 minutes from "Status Quo".  Stated runtime is 1:03.
+
 -->I'm going to recommend assuming 12 minutes on the then-extant routing (1:15->1:03), or 16% (12 minutes saved on a 75-minute start).
+
 -110 MPH on the Peninsula/Newport News line (CSX): $432m (reduce to $310m?)
+
 ->Reduces runtime by 14 minutes from "No Action" and 28 minutes from "Status Quo".  Stated runtime is 0:57.
+
 -->I'm going to recommend assuming 18 minutes on the then-extant routing (1:15->1:57), or 24% (18 minutes saved on a 75-minute start)
+
 -->The report gives the "current" runtime from Newport News->Richmond as 1:25 and the "status quo" runtime as 1:11.  The contemporaneous timetable gave NPN->RVM as 1:14 and NPN->RVR as an additional 20-30 minutes.  I'm presuming that RVM is used based on other things in the document.  When the station moved from the then-current location (down by Mercury Blvd) to the new one (Bland Blvd, by the airport), the runtime was cut by 9 minutes (though it had crept up by a minute in the intervening years).  So the posted travel time doesn't add up and the station moved as well.
 
 -->This stand-alone option provided for up to 9x/day on the line (adding 6x/day from the baseline alternative of 3x/day).
 
 
 -90 MPH on the Southside/Norfolk line (NS): $475m (reduce to $150m stand-alone?)
+
 ->Reduction is 3 minutes vs 79 MPH operation (1:38->1:35) in the report.
+
 -->I'm going to recommend a 5% reduction here.  A pure adjustment would give 3%, but (1) existing Norfolk service wasn't in place and (2) I suspect there are a number of assumptions in the report that are a little bit "off".  This amounts to a one-minute difference, and there's a re-routing in Suffolk that was supposed to be part of the project that stalled out.
+
 -110 MPH on the Southside/Norfolk line (NS): $543m (reduce to $225m stand-alone?)
+
 ->Reduction is 11 minutes vs 79 MPH operation (1:38->1:27) in the report.
+
 -->I'm going to recommend a 12% reduction here.  A pure adjustment would give 11%, but see above for why I'm rounding up instead of down.
 
 -->This stand-alone option provided for up to 6x/day on the line (adding 6x/day from the baseline alternative of 0x/day).
