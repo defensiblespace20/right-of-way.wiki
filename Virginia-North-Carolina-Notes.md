@@ -46,3 +46,6 @@ Of note, the report estimated Norfolk at $412.3m for 3x/day at 79 MPH vs $475m/$
 ->If VA buys the Newport News line, I'd drop the costs by a bit for the Newport News segment (to represent the state now being able to prioritize itself rather than having to beg for slots).  The tension here is actually part of the complicated dance around Newport News service improvements - the state doesn't want to be stuck paying for anything CSX "would just do anyway".
 
 (3) I would add back in the electrification plans in the 12/15 release of the game, albeit adjusting for the cost to only cover each segment (and adding in NC), with similar adjustments of runtime and so on.  I expect that the state can electrify the segments it owns without the freight RRs throwing a fit (there was old PRR catenary stuff still up on the Long Bridge for the longest time, so they absolutely ran wires through the First Avenue tunnel).  Only Norfolk is questionable at that point, and I think you could just bump the cost by some amount (10-20%?) to allow for double-stack clearance and move on.
+
+Added midday 12/17:
+Newport News should have a third slot enabled by Long Bridge.  NPN had a train shuffle due to the project, but my understanding is that Norfolk and Newport News both go to 3x/day in 2030.
